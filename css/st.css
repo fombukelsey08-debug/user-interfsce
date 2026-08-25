@@ -1,0 +1,72 @@
+
+.icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.icon.small {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+.logo-icon {
+  width: 22px;
+  height: 22px;
+  background: #7c3aed;
+  border-radius: 6px;
+  padding: 4px;
+  box-sizing: content-box;
+  color: #fff;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-box .icon {
+  color: #9ca3af;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.topbar-right .icon {
+  color: #6b7280;
+}
+
+.stat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.stat-icon .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  color: #1b1035;
+  margin-bottom: 12px;
+}
